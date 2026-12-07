@@ -170,6 +170,7 @@ Verified open & requestable egocentric human datasets, with precise release date
 
 | 数据集 | 机构 | 日期 | 规模 | 视角 | 下载 | 入口 | 类型 |
 |---|---|---|---|---|---|---|---|
+| Rizlytics Lab Vial Filling & Capping Sample | Rizlytics | 2026-11-26 | 2 episodes / 7 min 47 s | Head-mounted egocentric, 4K 59.94 fps, IMU, hand landmarks, head pose | - | https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample | gated (auto-approve) |
 | 10Kh RealOmni-Open | 简智机器人 GenRobot | 2026-01-06 | >10,000 h | 单目 | - | https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData | gated |
 | EgoSuite-Open100K | 光轮智能 Lightwheel | 2026-08-20 | 100,000 h | 头+腕 | - | https://huggingface.co/collections/LightwheelAI/egosuite-open100k | gated(collection: EgoStandard/EgoPro/EgoDemo) |
 | EgoDemo | 光轮智能 Lightwheel | 2026-08-07 | - | 头+腕 | 148,293 | https://huggingface.co/datasets/LightwheelAI/EgoDemo | gated(manual) |
